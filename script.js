@@ -5,7 +5,7 @@
 const WHATSAPP_CONTACTS = {
   zimbabwe1: "263778198964",
   zimbabwe2: "263782516248",
-  nigeria: "2348161588159"
+  nigeria: "2349019293192"
 };
 
 // Automatically display the current year.
