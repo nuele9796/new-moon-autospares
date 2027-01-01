@@ -1,31 +1,94 @@
-// IMPORTANT: Replace this with your business WhatsApp number, including country code.
- // Zimbabwe country code is 263. Example format: 263771234567 (digits only).
-const BUSINESS_WHATSAPP_NUMBER = "REPLACE_WITH_YOUR_NUMBER";
 
-document.getElementById("year").textContent = new Date().getFullYear();
+// New Moon Auto Spares WhatsApp contacts
+// Change these numbers whenever your business contacts change.
 
+const WHATSAPP_CONTACTS = {
+  zimbabwe1: "263778198964",
+  zimbabwe2: "263782516248",
+  nigeria: "2348161588159"
+};
+
+// Automatically display the current year.
+const yearElement = document.getElementById("year");
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+// Allow customers to select their preferred WhatsApp contact.
+const form = document.getElementById("enquiry-form");
+
+if (form) {
+  const contactLabel = document.createElement("label");
+  contactLabel.className = "contact-choice";
+  contactLabel.textContent = "Choose WhatsApp contact";
+
+  const contactSelect = document.createElement("select");
+  contactSelect.name = "whatsapp-contact";
+  contactSelect.required = true;
+
+  const contacts = [
+    { value: "zimbabwe1", text: "Zimbabwe - Contact 1 (+263 778 198 964)" },
+    { value: "zimbabwe2", text: "Zimbabwe - Contact 2 (+263 782 516 248)" },
+    { value: "nigeria", text: "Nigeria (+234 816 158 8159)" }
+  ];
+
+  contacts.forEach((contact) => {
+    const option = document.createElement("option");
+    option.value = contact.value;
+    option.textContent = contact.text;
+    contactSelect.appendChild(option);
+  });
+
+  contactLabel.appendChild(contactSelect);
+
+  const submitButton = form.querySelector(
+    'button[type="submit"], input[type="submit"]'
+  );
+
+  if (submitButton) {
+    form.insertBefore(contactLabel, submitButton);
+  } else {
+    form.appendChild(contactLabel);
+  }
+}
+
+// Clicking a vehicle brand fills in the enquiry form.
 document.querySelectorAll(".brand-card").forEach((card) => {
   card.addEventListener("click", () => {
     const brand = card.dataset.brand;
-    const select = document.querySelector('select[name="brand"]');
-    if (select) select.value = brand;
+    const brandSelect = document.querySelector('select[name="brand"]');
+
+    if (brandSelect) {
+      brandSelect.value = brand;
+    }
   });
 });
 
-document.getElementById("enquiry-form").addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (BUSINESS_WHATSAPP_NUMBER === "REPLACE_WITH_YOUR_NUMBER") {
-    alert("The website owner needs to add the business WhatsApp number in script.js before enquiries can be sent.");
-    return;
-  }
-  const form = new FormData(event.currentTarget);
-  const message = [
-    "Hello New Moon Auto Spares, I would like to enquire about a part.",
-    `Name: ${form.get("name")}`,
-    `Vehicle: ${form.get("brand")} ${form.get("vehicle")}`,
-    `Part needed: ${form.get("part")}`,
-    `Location: ${form.get("location")}`
-  ].join("\n");
-  const url = `https://wa.me/${BUSINESS_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-  window.open(url, "_blank", "noopener,noreferrer");
-});
+// Prepare and open the customer's WhatsApp enquiry.
+if (form) {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const formData = new FormData(form);
+    const selectedContact = formData.get("whatsapp-contact");
+    const phoneNumber = WHATSAPP_CONTACTS[selectedContact];
+
+    if (!phoneNumber) {
+      alert("Please choose a valid WhatsApp contact.");
+      return;
+    }
+
+    const message = [
+      "Hello New Moon Auto Spares, I would like to enquire about a part.",
+      `Name: ${formData.get("name")}`,
+      `Vehicle: ${formData.get("brand")} ${formData.get("vehicle")}`,
+      `Part needed: ${formData.get("part")}`,
+      `Location: ${formData.get("location")}`
+    ].join("\n");
+
+    const url =
+      `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+    window.open(url, "_blank", "noopener,noreferrer");
+  });
+}
