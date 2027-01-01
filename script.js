@@ -29,7 +29,7 @@ if (form) {
   const contacts = [
     { value: "zimbabwe1", text: "Zimbabwe - Contact 1 (+263 778 198 964)" },
     { value: "zimbabwe2", text: "Zimbabwe - Contact 2 (+263 782 516 248)" },
-    { value: "nigeria", text: "Nigeria (+234 816 158 8159)" }
+    { value: "nigeria", text: "Nigeria (+234 901 929 3192)" }
   ];
 
   contacts.forEach((contact) => {
