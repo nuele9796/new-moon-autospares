@@ -1,6 +1,6 @@
 
 // New Moon Auto Spares WhatsApp contacts
-// Change these numbers whenever your business contacts change.
+// Update these numbers whenever your business contacts change.
 
 const WHATSAPP_CONTACTS = {
   zimbabwe1: "263778198964",
@@ -10,6 +10,7 @@ const WHATSAPP_CONTACTS = {
 
 // Automatically display the current year.
 const yearElement = document.getElementById("year");
+
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
@@ -27,9 +28,18 @@ if (form) {
   contactSelect.required = true;
 
   const contacts = [
-    { value: "zimbabwe1", text: "Zimbabwe - Contact 1 (+263 778 198 964)" },
-    { value: "zimbabwe2", text: "Zimbabwe - Contact 2 (+263 782 516 248)" },
-    { value: "nigeria", text: "Nigeria (+234 901 929 3192)" }
+    {
+      value: "zimbabwe1",
+      text: "Zimbabwe - Contact 1 (+263 778 198 964)"
+    },
+    {
+      value: "zimbabwe2",
+      text: "Zimbabwe - Contact 2 (+263 782 516 248)"
+    },
+    {
+      value: "nigeria",
+      text: "Nigeria (+234 901 929 3192)"
+    }
   ];
 
   contacts.forEach((contact) => {
