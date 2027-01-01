@@ -173,3 +173,306 @@ a {
   letter-spacing: 2px;
   font-size: 9px;
 }
+
+.trust-strip {
+  display: flex;
+  justify-content: center;
+  gap: 11%;
+  padding: 28px 5%;
+  border-bottom: 1px solid var(--line);
+}
+
+.trust-strip div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trust-strip strong {
+  font: 700 17px Manrope;
+}
+
+.trust-strip span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.section,
+.how-section {
+  padding: 85px 10%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.section-heading h2,
+.how-section h2,
+.contact-section h2 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.section-heading > p {
+  max-width: 340px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.brand-category-title {
+  font: 700 20px Manrope, sans-serif;
+  margin: 35px 0 16px;
+  color: var(--ink);
+}
+
+.brand-category-note {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: -5px 0 20px;
+}
+
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.brand-card {
+  min-height: 180px;
+  border: 1px solid var(--line);
+  padding: 23px 17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  transition: .2s;
+}
+
+.brand-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(23, 32, 39, .07);
+}
+
+.brand-icon {
+  font: 700 28px Manrope;
+  color: var(--gold);
+}
+
+.brand-card strong {
+  font: 700 15px Manrope;
+}
+
+.brand-card small {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.how-section {
+  background: var(--cream);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.steps article {
+  border-top: 1px solid #c9bda7;
+  padding-top: 18px;
+}
+
+.steps article > span {
+  font: 700 12px Manrope;
+  color: #a17b38;
+}
+
+.steps h3 {
+  font: 700 17px Manrope;
+  margin: 20px 0 8px;
+}
+
+.steps p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.contact-section {
+  padding: 85px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.contact-section > div > p:last-child {
+  max-width: 420px;
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #4d565d;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  padding: 13px;
+  font: 13px 'DM Sans';
+  background: #fff;
+  color: var(--ink);
+  border-radius: 0;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px solid var(--gold);
+  border-color: var(--gold);
+}
+
+form .button {
+  width: 100%;
+}
+
+.form-note {
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0;
+}
+
+footer {
+  padding: 25px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--ink);
+  color: #fff;
+}
+
+footer p {
+  font-size: 10px;
+  color: #c3c8cc;
+}
+
+.footer-brand small {
+  color: #c3c8cc;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    height: auto;
+    padding: 18px 6%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .site-header nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .header-cta {
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  .hero {
+    padding: 55px 7%;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-panel {
+    min-height: 240px;
+  }
+
+  .trust-strip {
+    gap: 22px;
+    justify-content: space-around;
+  }
+
+  .trust-strip strong {
+    font-size: 13px;
+  }
+
+  .trust-strip span {
+    font-size: 9px;
+  }
+
+  .section,
+  .how-section,
+  .contact-section {
+    padding: 60px 7%;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  footer {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer p {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand strong {
+    font-size: 13px;
+  }
+
+  .brand-card {
+    min-height: 155px;
+    padding: 16px 12px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+}
