@@ -9,32 +9,52 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
   <header class="site-header">
     <a class="brand" href="#" aria-label="New Moon Auto Spares home">
       <span class="brand-mark">◒</span>
-      <span><strong>NEW MOON</strong><small>AUTO SPARES</small></span>
+      <span>
+        <strong>NEW MOON</strong>
+        <small>AUTO SPARES</small>
+      </span>
     </a>
+
     <nav aria-label="Main navigation">
       <a href="#brands">Vehicle brands</a>
+      <a href="#catalogue">Catalogue</a>
       <a href="#how">How to order</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="#contact">Enquire now</a>
+
+    <a class="header-cta" href="#catalogue">
+      Explore catalogue
+    </a>
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">YOUR TRUSTED AUTO PARTS DESTINATION</p>
-        <h1>The right parts.<br><em>The right fit.</em></h1>
+
+        <h1>
+          The right parts.<br>
+          <em>The right fit.</em>
+        </h1>
+
         <p class="hero-text">
           Specialising in Volkswagen and Audi spare parts,
           with parts for BMW, Ford, Jeep, Land Rover,
           Mercedes-Benz and Toyota. Contact us to check
           availability and compatibility before ordering.
         </p>
-        <a class="button button-gold" href="#brands">Explore vehicle brands</a>
+
+        <a class="button button-gold" href="#catalogue">
+          Explore our catalogue
+        </a>
       </div>
+
       <div class="hero-panel" aria-label="New Moon Auto Spares brand panel">
         <div class="moon-symbol">◒</div>
         <p>NEW MOON</p>
@@ -43,119 +63,308 @@
       </div>
     </section>
 
+    <!-- TRUST STRIP -->
     <section class="trust-strip">
-      <div><strong>8</strong><span>Vehicle brands</span></div>
-      <div><strong>VW & Audi</strong><span>Primary specialisation</span></div>
-      <div><strong>Zimbabwe</strong><span>Based business</span></div>
+      <div>
+        <strong>8</strong>
+        <span>Vehicle brands</span>
+      </div>
+      <div>
+        <strong>VW & Audi</strong>
+        <span>Primary specialisation</span>
+      </div>
+      <div>
+        <strong>Zimbabwe</strong>
+        <span>Based business</span>
+      </div>
     </section>
 
+    <!-- VEHICLE BRANDS -->
     <section class="section" id="brands">
       <div class="section-heading">
         <div>
           <p class="eyebrow">SHOP BY MAKE</p>
           <h2>Choose your vehicle</h2>
         </div>
+
         <p>
-          Select your vehicle brand and tell us your model,
-          year and the part you need.
+          Select your vehicle brand and explore our
+          available spare-parts categories.
         </p>
       </div>
 
       <h3 class="brand-category-title">Our primary brands</h3>
+
       <div class="brand-grid">
-        <a class="brand-card" href="#contact" data-brand="Volkswagen">
+        <a class="brand-card" href="#catalogue" data-brand="Volkswagen">
           <span class="brand-icon">VW</span>
           <strong>Volkswagen</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore VW parts →</small>
         </a>
-        <a class="brand-card" href="#contact" data-brand="Audi">
+
+        <a class="brand-card" href="#catalogue" data-brand="Audi">
           <span class="brand-icon">◎</span>
           <strong>Audi</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore Audi parts →</small>
         </a>
       </div>
 
       <h3 class="brand-category-title">Other available brands</h3>
+
       <div class="brand-grid">
-        <a class="brand-card" href="#contact" data-brand="BMW">
+        <a class="brand-card" href="#catalogue" data-brand="BMW">
           <span class="brand-icon">◉</span>
           <strong>BMW</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore BMW parts →</small>
         </a>
-        <a class="brand-card" href="#contact" data-brand="Ford">
+
+        <a class="brand-card" href="#catalogue" data-brand="Ford">
           <span class="brand-icon">F</span>
           <strong>Ford</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore Ford parts →</small>
         </a>
-        <a class="brand-card" href="#contact" data-brand="Jeep">
+
+        <a class="brand-card" href="#catalogue" data-brand="Jeep">
           <span class="brand-icon">J</span>
           <strong>Jeep</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore Jeep parts →</small>
         </a>
-        <a class="brand-card" href="#contact" data-brand="Land Rover">
+
+        <a class="brand-card" href="#catalogue" data-brand="Land Rover">
           <span class="brand-icon">LR</span>
           <strong>Land Rover</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore Land Rover parts →</small>
         </a>
-        <a class="brand-card" href="#contact" data-brand="Mercedes-Benz">
+
+        <a class="brand-card" href="#catalogue" data-brand="Mercedes-Benz">
           <span class="brand-icon">★</span>
           <strong>Mercedes-Benz</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore Mercedes parts →</small>
         </a>
-        <a class="brand-card" href="#contact" data-brand="Toyota">
+
+        <a class="brand-card" href="#catalogue" data-brand="Toyota">
           <span class="brand-icon">T</span>
           <strong>Toyota</strong>
-          <small>Browse parts / enquire →</small>
+          <small>Explore Toyota parts →</small>
         </a>
       </div>
     </section>
 
+    <!-- PRODUCT CATALOGUE -->
+    <section class="section catalogue-section" id="catalogue">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DISCOVER OUR PRODUCTS</p>
+          <h2>Parts catalogue</h2>
+        </div>
+
+        <p>
+          Search for automotive parts and explore products
+          by vehicle brand or category.
+        </p>
+      </div>
+
+      <!-- SEARCH -->
+      <div class="catalogue-search">
+        <label for="product-search">Search products</label>
+
+        <input
+          type="search"
+          id="product-search"
+          placeholder="Search by part name or part number..."
+        >
+      </div>
+
+      <!-- FILTERS -->
+      <div class="catalogue-filters">
+
+        <label>
+          Vehicle brand
+
+          <select id="brand-filter">
+            <option value="">All brands</option>
+            <option value="Volkswagen">Volkswagen</option>
+            <option value="Audi">Audi</option>
+            <option value="BMW">BMW</option>
+            <option value="Ford">Ford</option>
+            <option value="Jeep">Jeep</option>
+            <option value="Land Rover">Land Rover</option>
+            <option value="Mercedes-Benz">Mercedes-Benz</option>
+            <option value="Toyota">Toyota</option>
+          </select>
+        </label>
+
+        <label>
+          Product category
+
+          <select id="category-filter">
+            <option value="">All categories</option>
+            <option value="Engine">Engine and components</option>
+            <option value="Transmission">Transmission</option>
+            <option value="Brakes">Braking system</option>
+            <option value="Suspension">Suspension and steering</option>
+            <option value="Electrical">Electrical and electronics</option>
+            <option value="Cooling">Cooling system</option>
+            <option value="Body">Body parts</option>
+            <option value="Filters">Filters and servicing</option>
+            <option value="Interior">Interior components</option>
+          </select>
+        </label>
+
+      </div>
+
+      <!-- PRODUCT RESULTS -->
+      <div class="catalogue-results-heading">
+        <h3>Available products</h3>
+
+        <button
+          type="button"
+          id="clear-filters"
+          class="clear-filters"
+        >
+          Clear filters
+        </button>
+      </div>
+
+      <div id="product-grid" class="product-grid">
+
+        <div class="catalogue-empty">
+          <div class="catalogue-empty-icon">◒</div>
+
+          <h3>Our catalogue is being prepared</h3>
+
+          <p>
+            We're preparing our product listings.
+            Check back as we add more automotive spare parts.
+          </p>
+
+          <a href="#contact" class="button button-gold">
+            Request a part
+          </a>
+        </div>
+
+      </div>
+
+      <!-- SHOPPING CART -->
+      <section class="cart-section" id="shopping-cart">
+
+        <div class="cart-heading">
+          <div>
+            <p class="eyebrow">YOUR SELECTION</p>
+            <h2>Shopping cart</h2>
+          </div>
+
+          <span class="cart-count" id="cart-count">0 items</span>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+          <p class="cart-empty">
+            Your shopping cart is currently empty.
+            Products you add will appear here.
+          </p>
+        </div>
+
+        <div class="cart-total">
+          <span>Estimated total</span>
+          <strong id="cart-total">US$0.00</strong>
+        </div>
+
+        <button
+          type="button"
+          id="cart-enquiry"
+          class="button button-gold"
+          disabled
+        >
+          Enquire about selected products
+        </button>
+
+        <p class="form-note">
+          Product prices and availability will be confirmed
+          before an order is finalised.
+        </p>
+
+      </section>
+
+    </section>
+
+    <!-- HOW TO ORDER -->
     <section class="how-section" id="how">
+
       <div class="section-heading">
         <div>
           <p class="eyebrow">SIMPLE PROCESS</p>
           <h2>How to order</h2>
         </div>
-        <p>We help confirm the part before you arrange payment and delivery.</p>
+
+        <p>
+          We help confirm the part before you arrange
+          payment and delivery.
+        </p>
       </div>
+
       <div class="steps">
+
         <article>
           <span>01</span>
-          <h3>Tell us your vehicle</h3>
-          <p>Share the make, model, year and (if available) part number.</p>
+          <h3>Find your part</h3>
+          <p>
+            Search the catalogue or tell us your vehicle
+            make, model, year and part number.
+          </p>
         </article>
+
         <article>
           <span>02</span>
           <h3>Confirm the part</h3>
-          <p>We check availability, condition, price and compatibility with you.</p>
+          <p>
+            We check availability, condition, price
+            and compatibility with you.
+          </p>
         </article>
+
         <article>
           <span>03</span>
           <h3>Arrange delivery</h3>
-          <p>We confirm the delivery location, cost and expected timeframe.</p>
+          <p>
+            We confirm the delivery location, cost
+            and expected timeframe.
+          </p>
         </article>
+
       </div>
     </section>
 
+    <!-- CONTACT FORM -->
     <section class="contact-section" id="contact">
+
       <div>
         <p class="eyebrow">NEED A PART?</p>
+
         <h2>Let's find the right one.</h2>
+
         <p>
-          Send us your vehicle details and the part you are looking for.
-          Choose your preferred WhatsApp contact and we'll receive
-          your enquiry.
+          Send us your vehicle details and the part
+          you are looking for. Choose your preferred
+          WhatsApp contact and we'll receive your enquiry.
         </p>
       </div>
 
       <form id="enquiry-form">
+
         <label>
           Your name
-          <input name="name" required placeholder="Full name">
+
+          <input
+            name="name"
+            required
+            placeholder="Full name"
+          >
         </label>
 
         <label>
           Vehicle brand
+
           <select name="brand" required>
             <option value="">Choose a brand</option>
             <option>Volkswagen</option>
@@ -171,17 +380,33 @@
 
         <label>
           Vehicle model and year
-          <input name="vehicle" required placeholder="e.g. VW Golf 7, 2015">
+
+          <input
+            name="vehicle"
+            required
+            placeholder="e.g. VW Golf 7, 2015"
+          >
         </label>
 
         <label>
           Part you need
-          <textarea name="part" rows="3" required placeholder="Describe the part or add its part number"></textarea>
+
+          <textarea
+            name="part"
+            rows="3"
+            required
+            placeholder="Describe the part or add its part number"
+          ></textarea>
         </label>
 
         <label>
           Your location
-          <input name="location" required placeholder="City / town and country">
+
+          <input
+            name="location"
+            required
+            placeholder="City / town and country"
+          >
         </label>
 
         <button class="button button-gold" type="submit">
@@ -189,21 +414,37 @@
         </button>
 
         <p class="form-note">
-          Your enquiry will open in WhatsApp using the contact number you select.
+          Your enquiry will open in WhatsApp using
+          the contact number you select.
         </p>
+
       </form>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer>
+
     <a class="brand footer-brand" href="#">
       <span class="brand-mark">◒</span>
-      <span><strong>NEW MOON</strong><small>AUTO SPARES</small></span>
+
+      <span>
+        <strong>NEW MOON</strong>
+        <small>AUTO SPARES</small>
+      </span>
     </a>
-    <p>© <span id="year"></span> New Moon Auto Spares. All rights reserved.</p>
+
+    <p>
+      © <span id="year"></span>
+      New Moon Auto Spares. All rights reserved.
+    </p>
+
     <p>Zimbabwe</p>
+
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
