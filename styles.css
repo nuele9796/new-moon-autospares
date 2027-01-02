@@ -476,3 +476,118 @@ footer p {
     font-size: 38px;
   }
 }
+/* =================================
+   NEW MOON AUTO SPARES - CATALOGUE
+================================= */
+
+.catalogue-section {
+  background: var(--cream);
+}
+
+.catalogue-search {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.catalogue-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.catalogue-filters select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+#clear-filters {
+  padding: 12px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.catalogue-empty {
+  grid-column: 1 / -1;
+  padding: 35px 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  text-align: center;
+  color: var(--muted);
+}
+
+.cart-section {
+  margin-top: 45px;
+  padding: 25px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.cart-section h3 {
+  color: var(--gold);
+}
+
+#cart-items {
+  margin: 20px 0;
+}
+
+#cart-total {
+  color: var(--gold);
+}
+
+#cart-enquiry {
+  margin-top: 18px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#cart-enquiry:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .catalogue-filters,
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-section {
+    padding: 18px;
+  }
+}
+
